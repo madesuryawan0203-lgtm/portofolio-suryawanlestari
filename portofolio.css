@@ -1,0 +1,187 @@
+/* ------------------------------
+   RESET & GLOBAL SETTINGS
+------------------------------ */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body{
+  background:#0f1d2e;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* ------------------------------
+   NAVBAR
+------------------------------ */
+.navbar{
+  width:100%;
+  padding:18px 40px;
+  position:fixed;
+  top:0;
+  left:0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,0.08);
+  z-index:999;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:700;
+  color:#7fc8ff;
+  letter-spacing:1px;
+}
+
+.menu-btn{
+  color:white;
+  font-weight:600;
+  text-decoration:none;
+  background:#7fc8ff;
+  padding:10px 18px;
+  border-radius:8px;
+  color:#001726;
+  transition:0.25s;
+}
+
+.menu-btn:hover{
+  background:#5ab2e8;
+}
+
+/* ------------------------------
+   HERO SECTION
+------------------------------ */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:140px 40px 80px;
+  gap:40px;
+}
+
+.hero-text{
+  max-width:550px;
+}
+
+.hero-text h1{
+  font-size:42px;
+  font-weight:700;
+  color:#7fc8ff;
+  margin-bottom:10px;
+}
+
+.hero-text p{
+  color:#d0d7e2;
+  font-size:18px;
+  margin-bottom:20px;
+}
+
+.btn-primary{
+  display:inline-block;
+  background:#7fc8ff;
+  color:#001726;
+  padding:12px 20px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:700;
+  transition:0.25s;
+}
+
+.btn-primary:hover{
+  background:#5ab2e8;
+}
+
+/* FOTO HERO */
+.hero-img img{
+  width:300px;
+  height:380px;
+  object-fit:cover;
+  border-radius:14px;
+  box-shadow:0 8px 28px rgba(0,0,0,0.55);
+  border:3px solid rgba(255,255,255,0.14);
+}
+
+/* ------------------------------
+   PORTFOLIO SECTION
+------------------------------ */
+.portfolio{
+  padding:40px;
+  margin-top:40px;
+}
+
+.portfolio h2{
+  font-size:28px;
+  margin-bottom:20px;
+  text-align:center;
+  color:#7fc8ff;
+}
+
+.card{
+  max-width:420px;
+  margin:30px auto;
+  background:rgba(255,255,255,0.05);
+  padding:22px;
+  border-radius:16px;
+  text-align:center;
+  backdrop-filter:blur(10px);
+  box-shadow:0 6px 25px rgba(0,0,0,0.45);
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+.card img{
+  width:170px;
+  height:200px;
+  border-radius:10px;
+  object-fit:cover;
+  margin-bottom:16px;
+  border:2px solid rgba(255,255,255,0.18);
+}
+
+.card h3{
+  font-size:22px;
+  color:#7fc8ff;
+  margin-bottom:6px;
+}
+
+.info{
+  color:#d0d7e2;
+  font-size:15px;
+}
+
+.desc{
+  margin-top:14px;
+  color:#dce6f5;
+  font-size:16px;
+  line-height:1.6;
+}
+
+/* ------------------------------
+   FOOTER
+------------------------------ */
+footer{
+  padding:20px;
+  text-align:center;
+  color:#8faec7;
+  border-top:1px solid rgba(255,255,255,0.1);
+  margin-top:30px;
+}
+
+/* ------------------------------
+   RESPONSIVE
+------------------------------ */
+@media (max-width:900px){
+  .hero{
+    flex-direction:column-reverse;
+    text-align:center;
+  }
+  .hero-img img{
+    width:260px;
+    height:330px;
+  }
+}
